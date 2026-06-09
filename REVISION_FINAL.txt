@@ -1,0 +1,16 @@
+REVISIÓN FINAL OK2
+
+Revisión aplicada:
+- app.js validado con node --check.
+- Rutas de index/admin revisadas.
+- /admin.html y /admin/ funcionan con Vercel rewrites.
+- Supabase compatible con esquema antiguo y nuevo:
+  fixture_images: image / image_url
+  news: text/body, image/image_url, date_text/date
+  presidents: image/image_url
+  results: date_text/date
+- settings corregido con upsert por key.
+- supabase_setup.sql actualizado con ALTER TABLE IF NOT EXISTS para compatibilidad.
+- Clave Admin: ADMINRIMEN1932
+
+Subir este ZIP descomprimido al repositorio nuevo.
